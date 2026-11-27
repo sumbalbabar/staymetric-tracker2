@@ -1,0 +1,25 @@
+{
+  "name": "staymetric-trackers",
+  "private": true,
+  "version": "1.0.1",
+  "description": "StayMetric hotel and restaurant trackers (React + Vite). Data is saved in the browser with localStorage.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "prebuild": "node check-files.js",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "jspdf": "^2.5.2",
+    "jspdf-autotable": "^3.8.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0",
+    "xlsx": "0.18.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}

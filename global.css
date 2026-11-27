@@ -1,0 +1,11 @@
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #F2F6F4; }
+@media (prefers-color-scheme: dark) { body { background: #0B1B1C; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.sm-app { min-height: 100vh; }
+.sm-back { background: #07282A; padding: calc(8px + env(safe-area-inset-top, 0px)) 20px 8px; font: 500 .85rem "Figtree", "Segoe UI", system-ui, sans-serif; }
+.sm-back .in { max-width: 1140px; margin: 0 auto; }
+.sm-back a { color: #EAF3F0; text-decoration: none; }
+.sm-back a:hover { text-decoration: underline; }
+.sm-back a:focus-visible { outline: 3px solid #D9A650; outline-offset: 3px; }
+.sm-loading { padding: 40px 20px; font: 500 1rem "Figtree", system-ui, sans-serif; color: #52676A; }

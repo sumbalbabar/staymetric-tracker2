@@ -1,0 +1,29 @@
+.sm-home{
+  --bg:#F2F6F4;--surface:#FFFFFF;--ink:#10282A;--muted:#52676A;--line:#CBD9D5;--deep:#0E3B3D;--on-deep:#EAF3F0;--brass:#A9741F;
+  --head:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--body:"Figtree","Segoe UI",system-ui,sans-serif;
+  color-scheme:light;min-height:100vh;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--body);
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);box-sizing:border-box;
+}
+@media (prefers-color-scheme:dark){.sm-home{--bg:#0B1B1C;--surface:#12292B;--ink:#E6F0ED;--muted:#9DB3B0;--line:#26403F;--deep:#1B5A5C;--brass:#D9A650;color-scheme:dark}}
+.sm-home *{box-sizing:border-box}
+.sm-home :focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.sm-home .h-wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+.sm-home .h-head{border-bottom:1px solid var(--line)}
+.sm-home .h-nav{padding:18px 24px}
+.sm-home .h-logo{font-family:var(--head);font-weight:700;font-size:1.3rem;display:inline-flex;align-items:center;gap:10px}
+.sm-home .h-mark{display:inline-grid;grid-auto-flow:column;align-items:end;gap:3px;height:22px}
+.sm-home .h-mark i{display:block;width:6px;background:var(--brass);border-radius:1px}
+.sm-home .h-mark i:nth-child(1){height:9px}.sm-home .h-mark i:nth-child(2){height:15px}.sm-home .h-mark i:nth-child(3){height:22px}
+.sm-home h1{font:700 clamp(2rem,5vw,3.2rem)/1.1 var(--head);letter-spacing:-.02em;margin:56px 0 14px}
+.sm-home .h-lead{color:var(--muted);max-width:36em;margin:0 0 34px}
+.sm-home .h-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:760px){.sm-home .h-grid{grid-template-columns:1fr}}
+.sm-home .h-card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:26px;display:flex;flex-direction:column}
+.sm-home .h-card h2{font:700 1.5rem/1.1 var(--head);letter-spacing:-.02em;margin:0 0 6px}
+.sm-home .h-muted{color:var(--muted);margin:0}
+.sm-home .h-card ul{list-style:none;margin:16px 0 22px;padding:0}
+.sm-home .h-card li{padding:9px 0;border-top:1px solid var(--line)}
+.sm-home .h-card li:first-child{border-top:2px solid var(--ink)}
+.sm-home .h-btn{margin-top:auto;align-self:flex-start;display:inline-block;background:var(--deep);color:var(--on-deep);padding:13px 22px;border-radius:6px;font-weight:600;text-decoration:none;border:2px solid var(--deep)}
+.sm-home .h-btn:hover{background:transparent;color:var(--ink)}
+.sm-home .h-note{color:var(--muted);font-size:.92rem;margin:28px 0 64px;max-width:48em}
